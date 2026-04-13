@@ -1,0 +1,8 @@
+.next/
+node_modules/
+public/output/*.png
+public/output/*.jpg
+public/output/*.jpeg
+public/output/*.gif
+public/output/ad_input.*
+npm-debug.log*
